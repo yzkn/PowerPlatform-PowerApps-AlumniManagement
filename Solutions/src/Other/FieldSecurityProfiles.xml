@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FieldSecurityProfiles xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <FieldSecurityProfile name="Innai 連絡先の管理" description="卒業生の住所、郵便番号、電話番号、電子メールアドレスを読み書きできるようにする" fieldsecurityprofileid="{d46b3d42-22ea-54f4-ba98-bc4bac83cd45}">
+    <FieldPermissions>
+      <FieldPermission>
+        <EntityName>ya_alumni</EntityName>
+        <AttributeName>ya_address</AttributeName>
+        <CanRead>4</CanRead>
+        <CanUpdate>4</CanUpdate>
+        <CanCreate>4</CanCreate>
+        <CanReadUnmasked>0</CanReadUnmasked>
+      </FieldPermission>
+      <FieldPermission>
+        <EntityName>ya_alumni</EntityName>
+        <AttributeName>ya_postalcode</AttributeName>
+        <CanRead>4</CanRead>
+        <CanUpdate>4</CanUpdate>
+        <CanCreate>4</CanCreate>
+        <CanReadUnmasked>0</CanReadUnmasked>
+      </FieldPermission>
+      <FieldPermission>
+        <EntityName>ya_alumni</EntityName>
+        <AttributeName>ya_phonenumber</AttributeName>
+        <CanRead>4</CanRead>
+        <CanUpdate>4</CanUpdate>
+        <CanCreate>4</CanCreate>
+        <CanReadUnmasked>0</CanReadUnmasked>
+      </FieldPermission>
+      <FieldPermission>
+        <EntityName>ya_alumni</EntityName>
+        <AttributeName>ya_email</AttributeName>
+        <CanRead>4</CanRead>
+        <CanUpdate>4</CanUpdate>
+        <CanCreate>4</CanCreate>
+        <CanReadUnmasked>0</CanReadUnmasked>
+      </FieldPermission>
+    </FieldPermissions>
+  </FieldSecurityProfile>
+</FieldSecurityProfiles>

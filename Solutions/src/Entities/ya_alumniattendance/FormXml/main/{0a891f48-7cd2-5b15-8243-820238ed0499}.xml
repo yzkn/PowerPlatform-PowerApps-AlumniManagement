@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{0a891f48-7cd2-5b15-8243-820238ed0499}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{89902f93-4eec-5ac5-9fc4-585e8f169472}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{2dde3579-ba56-5095-a69d-88bd8f2c4ccb}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{9116c41b-74d0-56bf-bf3e-7c9653ee27a0}"><labels><label description="出欠番号" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" disabled="true" /></cell></row>
+<row><cell id="{19643c40-950f-5087-b575-df9c61277ce3}"><labels><label description="行事" languagecode="1041" /></labels><control id="ya_event" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_event" /></cell></row>
+<row><cell id="{41b1286e-27d9-5a2a-ae5f-ec9bf67d4a9c}"><labels><label description="卒業生" languagecode="1041" /></labels><control id="ya_alumni" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_alumni" /></cell></row>
+<row><cell id="{211369c5-f4a8-5599-9fc1-241dac51d9e6}"><labels><label description="出欠" languagecode="1041" /></labels><control id="ya_answer" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_answer" /></cell></row>
+<row><cell id="{1e372d40-36b4-5e11-adff-3aa4545d54d3}"><labels><label description="備考" languagecode="1041" /></labels><control id="ya_note" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_note" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

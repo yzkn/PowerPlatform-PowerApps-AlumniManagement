@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_alumni" />
+  <EntityRelationship Name="lk_ya_alumni_createdby" />
+  <EntityRelationship Name="lk_ya_alumni_modifiedby" />
+  <EntityRelationship Name="owner_ya_alumni" />
+  <EntityRelationship Name="team_ya_alumni" />
+  <EntityRelationship Name="user_ya_alumni" />
+  <EntityRelationship Name="ya_alumniattendance_ya_event_ya_alumnievent" />
+  <EntityRelationship Name="ya_alumniattendance_ya_alumni_ya_alumni" />
+</EntityRelationships>

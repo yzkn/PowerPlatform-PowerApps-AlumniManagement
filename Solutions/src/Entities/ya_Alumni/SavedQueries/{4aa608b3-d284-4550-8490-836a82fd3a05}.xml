@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>1</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{4aa608b3-d284-4550-8490-836a82fd3a05}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_studentid" select="1" icon="1" preview="1">
+        <row name="result" id="ya_alumniid">
+          <cell name="ya_studentid" width="300" />
+          <cell name="ya_surname" width="110" />
+          <cell name="ya_givenname" width="110" />
+          <cell name="ya_graduationyear" width="110" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>4</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_alumni">
+          <attribute name="ya_alumniid" />
+          <attribute name="ya_studentid" /><attribute name="ya_surname" /><attribute name="ya_givenname" /><attribute name="ya_graduationyear" />
+          <attribute name="createdon" />
+          <order attribute="ya_studentid" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <filter type="or" isquickfindfields="1">
+            <condition attribute="ya_studentid" operator="like" value="{0}" />
+            <condition attribute="ya_surname" operator="like" value="{0}" />
+            <condition attribute="ya_givenname" operator="like" value="{0}" />
+            <condition attribute="ya_maidenname" operator="like" value="{0}" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブな卒業生の簡易検索" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

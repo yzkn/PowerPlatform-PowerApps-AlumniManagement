@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Role id="{b8d9861e-cac9-53ff-9198-ef6ebde562ce}" name="Innai 名簿の閲覧者" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <RolePrivileges>
+    <RolePrivilege name="prvReadya_Alumni" level="Global" />
+    <RolePrivilege name="prvReadya_alumniattendance" level="Global" />
+    <RolePrivilege name="prvReadya_alumnievent" level="Global" />
+  </RolePrivileges>
+</Role>
