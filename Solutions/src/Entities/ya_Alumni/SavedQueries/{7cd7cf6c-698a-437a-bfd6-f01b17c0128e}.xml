@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{7cd7cf6c-698a-437a-bfd6-f01b17c0128e}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_studentid" select="1" icon="1" preview="1">
+        <row name="result" id="ya_alumniid">
+          <cell name="ya_graduationyear" width="100" />
+          <cell name="ya_studentid" width="300" />
+          <cell name="ya_surname" width="100" />
+          <cell name="ya_maidenname" width="100" />
+          <cell name="ya_givenname" width="100" />
+          <cell name="ya_department" width="140" />
+          <cell name="ya_class" width="90" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_alumni">
+          <attribute name="ya_alumniid" />
+          <attribute name="ya_studentid" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ya_graduationyear" />
+          <order attribute="ya_graduationyear" descending="true" />
+          <order attribute="ya_studentid" descending="true" />
+          <attribute name="ya_surname" />
+          <attribute name="ya_givenname" /><attribute name="ya_department" /><attribute name="ya_class" />
+          <attribute name="ya_maidenname" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブな卒業生" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

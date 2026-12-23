@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{599b11fb-24d4-595d-8e1d-b89a0fae9a77}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{a32a2d1f-3d3e-506f-bd9d-e654b759cb5f}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{3115ac18-7254-598f-b030-cda713fdc20c}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{3da3aa8a-6a6b-5073-9e46-59fecb345483}"><labels><label description="行事の名前" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" /></cell></row>
+<row><cell id="{7920d47d-ad97-5fb6-9606-5bf3d67172ad}"><labels><label description="開催日" languagecode="1041" /></labels><control id="ya_heldon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_heldon" /></cell></row>
+<row><cell id="{40298140-dc2b-50b4-a575-cdc460bae2d4}"><labels><label description="回答の期限" languagecode="1041" /></labels><control id="ya_deadline" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_deadline" /></cell></row>
+<row><cell id="{5fd8ea0d-678e-5547-93e5-0db72f41a9c6}"><labels><label description="場所" languagecode="1041" /></labels><control id="ya_place" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_place" /></cell></row>
+<row><cell id="{e9b11d20-f3f6-56ad-aadd-93eaf211056f}"><labels><label description="内容" languagecode="1041" /></labels><control id="ya_details" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_details" /></cell></row>
+</rows></section>
+                <section name="attendance" id="{95a18d07-bfb7-5520-9f4b-b3be478b081c}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="1" labelwidth="115">
+                  <labels><label description="出欠" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{1e6e414c-31a7-53fd-abf3-685a5498a6ba}" locklevel="0" colspan="1" rowspan="10" showlabel="false">
+                        <labels><label description="出欠" languagecode="1041" /></labels>
+                        <control id="Subgrid_attendance" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}" indicationOfSubgrid="true">
+                          <parameters>
+                            <ViewId>{8e369dac-79c0-5ffc-8ebf-73b7d6d3e5bc}</ViewId>
+                            <IsUserView>false</IsUserView>
+                            <RelationshipName>ya_alumniattendance_ya_event_ya_alumnievent</RelationshipName>
+                            <TargetEntityType>ya_alumniattendance</TargetEntityType>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableJumpBar>false</EnableJumpBar>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <RecordsPerPage>10</RecordsPerPage>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+</sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

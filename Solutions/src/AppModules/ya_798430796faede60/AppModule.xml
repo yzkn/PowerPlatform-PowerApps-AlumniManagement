@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppModule>
+  <UniqueName>ya_798430796faede60</UniqueName>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <WebResourceId>953b9fac-1e5e-e611-80d6-00155ded156f</WebResourceId>
+  <OptimizedFor></OptimizedFor>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <FormFactor>1</FormFactor>
+  <ClientType>4</ClientType>
+  <NavigationType>0</NavigationType>
+  <AppModuleComponents>
+    <AppModuleComponent type="1" schemaName="ya_alumni" />
+    <AppModuleComponent type="1" schemaName="ya_alumnievent" />
+    <AppModuleComponent type="1" schemaName="ya_alumniattendance" />
+    <AppModuleComponent type="62" schemaName="ya_52138cb52349406c" />
+  </AppModuleComponents>
+  <AppModuleRoleMaps>
+    <Role id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+    <Role id="{627090ff-40a3-4053-8790-584edc5be201}" />
+    <Role id="{98bf1094-8ad3-53b4-b713-a03c3496cf88}" />
+    <Role id="{b8d9861e-cac9-53ff-9198-ef6ebde562ce}" />
+  </AppModuleRoleMaps>
+  <LocalizedNames>
+    <LocalizedName description="卒業生名簿" languagecode="1041" />
+  </LocalizedNames>
+</AppModule>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Role id="{98bf1094-8ad3-53b4-b713-a03c3496cf88}" name="Innai 名簿の管理者" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendToya_Alumni" level="Global" />
+    <RolePrivilege name="prvAppendToya_alumniattendance" level="Global" />
+    <RolePrivilege name="prvAppendToya_alumnievent" level="Global" />
+    <RolePrivilege name="prvAppendya_Alumni" level="Global" />
+    <RolePrivilege name="prvAppendya_alumniattendance" level="Global" />
+    <RolePrivilege name="prvAppendya_alumnievent" level="Global" />
+    <RolePrivilege name="prvAssignya_Alumni" level="Global" />
+    <RolePrivilege name="prvAssignya_alumniattendance" level="Global" />
+    <RolePrivilege name="prvAssignya_alumnievent" level="Global" />
+    <RolePrivilege name="prvCreateya_Alumni" level="Global" />
+    <RolePrivilege name="prvCreateya_alumniattendance" level="Global" />
+    <RolePrivilege name="prvCreateya_alumnievent" level="Global" />
+    <RolePrivilege name="prvDeleteya_Alumni" level="Global" />
+    <RolePrivilege name="prvDeleteya_alumniattendance" level="Global" />
+    <RolePrivilege name="prvDeleteya_alumnievent" level="Global" />
+    <RolePrivilege name="prvReadya_Alumni" level="Global" />
+    <RolePrivilege name="prvReadya_alumniattendance" level="Global" />
+    <RolePrivilege name="prvReadya_alumnievent" level="Global" />
+    <RolePrivilege name="prvWriteya_Alumni" level="Global" />
+    <RolePrivilege name="prvWriteya_alumniattendance" level="Global" />
+    <RolePrivilege name="prvWriteya_alumnievent" level="Global" />
+  </RolePrivileges>
+</Role>
